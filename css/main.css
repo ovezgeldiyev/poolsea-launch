@@ -1,0 +1,480 @@
+@import "./fonts/stylesheet.css";
+html,
+body {
+  scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+
+button {
+  outline: none;
+}
+
+button:focus {
+  outline: none;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #fff;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+/*** 
+====================================================================
+Global Settings
+====================================================================
+   ***/
+body {
+  font-family: "Neue June", sans-serif;
+  font-size: 16px;
+  color: #000;
+  line-height: 24px;
+  font-weight: 400;
+  background: #fff;
+}
+
+a {
+  text-decoration: none;
+  opacity: 1;
+  color: #fff;
+  -webkit-transition: 0.3s ease;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+a:hover {
+  opacity: 0.88;
+}
+
+ul li {
+  list-style: none;
+}
+
+.auto__container {
+  position: relative;
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+h1 {
+  font-weight: 700;
+  font-size: 70px;
+  line-height: 85px;
+}
+
+.main {
+  overflow: hidden;
+}
+
+.button {
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+#launch {
+  background: linear-gradient(112.08deg, #112f68 -19.77%, #060c0d 56.84%);
+}
+#launch h1 {
+  font-family: "Bicubik", sans-serif;
+  font-weight: 400;
+  font-size: 96px;
+  line-height: 150%;
+  letter-spacing: -0.02em;
+  color: #fff;
+  text-align: center;
+}
+#launch h3 {
+  font-family: "Bicubik", sans-serif;
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 100%;
+  background: linear-gradient(268.3deg, #00fff9 -4.34%, #00c5ff 13.53%, #0078ff 93.71%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+#launch h6 {
+  font-family: "Bicubik", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  text-transform: uppercase;
+}
+#launch .launch__inner {
+  padding: 200px 0;
+  min-height: 100vh;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+#launch .launch__inner-top {
+  margin-bottom: 98px;
+}
+#launch .launch__inner-logo {
+  width: 76%;
+  max-width: 894px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin: 0 auto 18px;
+}
+#launch .launch__inner-logo img {
+  width: 100%;
+}
+#launch .launch__inner-row {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  margin: 0 -7px 120px;
+}
+#launch .launch__inner-social {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+#launch .launch__inner-social a {
+  width: 114px;
+  height: 114px;
+  border-radius: 30px;
+  border: 1px solid #00c2ff;
+  background-color: transparent;
+  -webkit-transition: 0.3s ease;
+  transition: 0.3s ease;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  position: relative;
+  margin-right: 32px;
+}
+#launch .launch__inner-social a:hover {
+  background-color: #00c2ff;
+}
+#launch .launch__inner-social a:last-child {
+  margin: 0;
+}
+#launch .launch__inner-social a svg {
+  width: 24px;
+  height: 24px;
+  -webkit-transition: 0.3s ease;
+  transition: 0.3s ease;
+  position: relative;
+  z-index: 3;
+  color: #fff;
+}
+#launch .launch__inner-social a:hover {
+  opacity: 1;
+}
+#launch .launch__inner-social a:hover:before {
+  opacity: 1;
+}
+#launch .launch__inner-social a:hover svg {
+  fill: #fff;
+}
+#launch .launch__inner h3 {
+  margin-bottom: 50px;
+  text-align: center;
+}
+#launch .launchLink {
+  margin: 7px;
+  width: calc(25% - 14px);
+  background: #1d2e46;
+  border-radius: 13px;
+  padding: 20px 40px 20px 30px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: end;
+      -ms-flex-pack: end;
+          justify-content: flex-end;
+  min-height: 90px;
+  color: #fff;
+}
+#launch .launchLink:hover svg {
+  -webkit-transform: translateX(5px);
+          transform: translateX(5px);
+}
+#launch .launchLink:last-child {
+  background: #182435;
+}
+#launch .launchLink__row {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+#launch .launchLink svg {
+  width: 24px;
+  height: 24px;
+  color: #fff;
+  -webkit-transition: 0.3s ease;
+  transition: 0.3s ease;
+}
+#launch .launchLink p {
+  margin-bottom: 8px;
+  font-family: "Neue June", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 100%;
+}
+
+@media (max-width: 1380px) {
+  #launch h1 {
+    font-size: 80px;
+  }
+  #launch h3 {
+    font-size: 40px;
+  }
+  #launch .launch__inner {
+    padding: 130px 0;
+  }
+  #launch .launch__inner-top {
+    margin-bottom: 70px;
+  }
+  #launch .launch__inner-logo {
+    width: 70%;
+  }
+  #launch .launch__inner-row {
+    margin-bottom: 90px;
+  }
+}
+@media (max-width: 1180px) {
+  .auto__container {
+    padding: 0 30px;
+  }
+
+  #launch h1 {
+    font-size: 70px;
+  }
+  #launch h3 {
+    font-size: 35px;
+  }
+  #launch h6 {
+    font-size: 14px;
+    line-height: 18px;
+  }
+  #launch .launch__inner {
+    padding: 90px 0;
+  }
+  #launch .launch__inner-top {
+    margin-bottom: 60px;
+  }
+  #launch .launch__inner-logo {
+    width: 65%;
+    margin-bottom: 12px;
+  }
+  #launch .launch__inner-row {
+    margin: 0 -5px 70px;
+  }
+  #launch .launch__inner-social a {
+    width: 90px;
+    height: 90px;
+    border-radius: 20px;
+    margin-right: 18px;
+  }
+  #launch .launch__inner h3 {
+    margin-bottom: 35px;
+  }
+  #launch .launchLink {
+    padding: 16px 20px;
+    min-height: 78px;
+    margin: 5px;
+    width: calc(25% - 10px);
+  }
+  #launch .launchLink svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+@media (max-width: 1024px) {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+
+  #launch h1 {
+    font-size: 60px;
+  }
+}
+@media (max-width: 930px) {
+  #launch h1 {
+    font-size: 50px;
+  }
+  #launch h3 {
+    font-size: 30px;
+  }
+  #launch h6 {
+    font-size: 12px;
+    line-height: 16px;
+  }
+  #launch .launch__inner {
+    padding: 60px 0;
+  }
+  #launch .launch__inner-social a {
+    width: 75px;
+    height: 75px;
+    border-radius: 15px;
+    margin-right: 16px;
+  }
+  #launch .launch__inner h3 {
+    margin-bottom: 24px;
+  }
+  #launch .launchLink {
+    border-radius: 8px;
+    min-height: 65px;
+    padding: 12px 16px;
+  }
+  #launch .launchLink p {
+    font-size: 11px;
+  }
+}
+@media (max-width: 750px) {
+  .auto__container {
+    padding: 0 20px;
+  }
+
+  #launch h1 {
+    font-size: 40px;
+  }
+  #launch .launch__inner-top {
+    margin-bottom: 44px;
+  }
+  #launch .launch__inner-row {
+    margin-bottom: 55px;
+  }
+  #launch .launchLink {
+    width: calc(50% - 10px);
+  }
+}
+@media (max-width: 540px) {
+  #launch h1 {
+    font-size: 30px;
+  }
+  #launch h3 {
+    font-size: 25px;
+  }
+  #launch h6 {
+    font-size: 14px;
+    line-height: 18px;
+  }
+  #launch .launch__inner {
+    padding: 40px 0;
+  }
+  #launch .launch__inner-row {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    margin: 0 0 50px 0;
+  }
+  #launch .launch__inner-logo {
+    width: 74%;
+    margin-bottom: 24px;
+  }
+  #launch .launch__inner-social a {
+    width: 65px;
+    height: 65px;
+    border-radius: 12px;
+    margin-right: 12px;
+  }
+  #launch .launch__inner-social a svg {
+    width: 18px;
+    height: 18px;
+  }
+  #launch .launchLink {
+    width: 100%;
+    margin: 0 0 10px 0;
+    padding: 14px 20px;
+    min-height: 68px;
+  }
+  #launch .launchLink p {
+    font-size: 12px;
+  }
+  #launch .launchLink:last-child {
+    margin: 0;
+  }
+  #launch .launchLink svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+@media (max-width: 440px) {
+  #launch h1 {
+    font-size: 26px;
+  }
+  #launch h3 {
+    font-size: 22px;
+  }
+}

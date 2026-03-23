@@ -1,0 +1,53 @@
+// 1450px
+@include xxxxlg-xxxxxlg {
+  // @include launch-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  @include launch-xxxlg-xxxxlg;
+}
+// 1250px
+@include xlg-xxlg-extra {
+//   @include launch-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  @include launch-xlg-xxlg;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  @include launch-lg-xlg;
+}
+// 930px
+@include md-lg {
+  @include launch-md-lg;
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+  @include launch-sm-md;
+}
+// 650px
+@include sm-md-extra {
+//   @include launch-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  @include launch-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+  @include launch-xxsm-xsm;
+}
+// 390px
+@include xxxsm-xxsm {
+  // @include launch-xxxsm-xxsm;
+}
